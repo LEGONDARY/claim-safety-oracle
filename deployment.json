@@ -1,0 +1,21 @@
+{
+  "network": "GenLayer Studio Next (studio-devnet, chain 61997)",
+  "deployer": "0x071F112Dd741045Bda6Bc4D951ee2cC623A61Df9",
+  "contractAddress": "0x63238f51E3f19208B4686a526A7F548ec9bdA0F9",
+  "deployTx": "0x321406e2266ccb7ae9ed48b2f77f7dde4824e426a9ff214f8586dfd8e1c6854f",
+  "tests": [
+    {
+      "label": "HARD",
+      "tx": "0xe4a62131efe24a8c6079358bf8e9bbe08d1b8d626248521713399cf484212308",
+      "last": "DO_NOT_TOUCH|hard_rule_drainer_pattern"
+    },
+    {
+      "label": "LLM",
+      "tx": "0x1727193cb7c4566b85c37b56694505ff01606f843226429d882fc3e9e795d4f8",
+      "last": "CLAIM_OK|llm_consensus_classification"
+    }
+  ],
+  "finalLast": "CLAIM_OK|llm_consensus_classification",
+  "finalStats": "total=2,claim_ok=1,verify_first=0,do_not_touch=1",
+  "deployedAt": "2026-12-13T23:21:27.091Z"
+}
